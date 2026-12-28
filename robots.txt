@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mohsenalariqy.github.io/furn-maqmara/sitemap.xml
